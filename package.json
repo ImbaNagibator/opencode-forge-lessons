@@ -1,0 +1,43 @@
+{
+  "name": "opencode-forge-lessons",
+  "version": "0.1.0",
+  "description": "Forge Lessons for OpenCode: the agent records lessons from corrections, you approve them, and approved lessons shape future requests.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "agent",
+    "lessons",
+    "memory"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.tsx"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.6.4"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode/theme": "2.6.4",
+    "@opentui/core": "0.9.19",
+    "@opentui/solid": "0.9.19",
+    "@types/node": "^22.0.0",
+    "solid-js": "^1.9.21",
+    "typescript": "^5.9.3"
+  }
+}
