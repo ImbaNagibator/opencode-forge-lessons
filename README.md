@@ -7,8 +7,9 @@ Part of the **Forge** family:
 - [`opencode-forge-lessons`](https://github.com/ImbaNagibator/opencode-forge-lessons) — project lessons (this repo)
 - [`opencode-forge-contract`](https://github.com/ImbaNagibator/opencode-forge-contract) — spec-locked acceptance criteria
 - [`opencode-forge-pilot`](https://github.com/ImbaNagibator/opencode-forge-pilot) — live session supervision panel
+- [`opencode-forge-graph`](https://github.com/ImbaNagibator/opencode-forge-graph) — local TS/JS code graph; appends related approved lessons to its tool results
 
-Each package is independent; install only what you need. `opencode-forge-pilot` reads the state created by the other two to show a summary.
+Each package is independent; install only what you need. `opencode-forge-pilot` reads the state created by the other packages to show a summary.
 
 ## What it does
 
