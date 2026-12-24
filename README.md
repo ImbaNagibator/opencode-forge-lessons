@@ -10,6 +10,7 @@ Part of the **Forge** family:
 - [`opencode-forge-graph`](https://github.com/ImbaNagibator/opencode-forge-graph) — local TS/JS code graph; appends related approved lessons to its tool results
 - [`opencode-forge-verify`](https://github.com/ImbaNagibator/opencode-forge-verify) — runs verification commands and records evidence, using graph-impacted tests in its suggestions
 - [`opencode-forge-method`](https://github.com/ImbaNagibator/opencode-forge-method) — skill pack (brainstorm, plan, TDD, debug, review, finish, handoff, UI accessibility) wired into the Forge plugins
+- [`opencode-forge-crew`](https://github.com/ImbaNagibator/opencode-forge-crew) — role subagents, `/crew-*` commands, enforced destructive-command guard and edit freeze
 
 Each package is independent; install only what you need. `opencode-forge-pilot` reads the state created by the other packages to show a summary.
 
