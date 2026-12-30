@@ -1,6 +1,6 @@
 {
   "name": "opencode-forge-lessons",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Forge Lessons for OpenCode: the agent records lessons from corrections, you approve them, and approved lessons shape future requests.",
   "type": "module",
   "license": "MIT",
