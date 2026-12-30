@@ -4,6 +4,15 @@
   "description": "Forge Lessons for OpenCode: the agent records lessons from corrections, you approve them, and approved lessons shape future requests.",
   "type": "module",
   "license": "MIT",
+  "author": "Dmitriy Zhuk",
+  "homepage": "https://github.com/ImbaNagibator/opencode-forge-lessons#readme",
+  "bugs": {
+    "url": "https://github.com/ImbaNagibator/opencode-forge-lessons/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ImbaNagibator/opencode-forge-lessons.git"
+  },
   "keywords": [
     "opencode",
     "opencode-plugin",

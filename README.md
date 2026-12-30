@@ -33,7 +33,26 @@ Each package is independent; install only what you need. `opencode-forge-pilot` 
 
 ## Install
 
-The packages are not published to npm yet. Clone the repo and point OpenCode at the package directory:
+Install from npm:
+
+```bash
+opencode plugin add opencode-forge-lessons@latest
+```
+
+Or add it to the `plugins` array in `opencode.json` (or `opencode.jsonc`) — global (`~/.config/opencode/opencode.json`) or project-local:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    "opencode-forge-lessons@latest"
+  ]
+}
+```
+
+`@latest` follows new releases; pin a version or range instead if you want stable updates. Config reloads live; no restart is needed. Run `/lessons` to verify the TUI part loaded.
+
+For local development, clone the repo, install dependencies and point OpenCode at the package directory:
 
 ```bash
 git clone https://github.com/ImbaNagibator/opencode-forge-lessons.git ~/src/opencode-forge-lessons
@@ -41,25 +60,11 @@ cd ~/src/opencode-forge-lessons
 npm install
 ```
 
-Then add the absolute path to `opencode.json` (or `opencode.jsonc`) — global (`~/.config/opencode/opencode.json`) or project-local:
-
 ```jsonc
-{
-  "$schema": "https://opencode.ai/config.json",
-  "plugins": [
-    "/Users/you/src/opencode-forge-lessons"
-  ]
-}
+"plugins": ["/Users/you/src/opencode-forge-lessons"]
 ```
 
-Config reloads live; no restart is needed. Run `/lessons` to verify the TUI part loaded.
-
-For local development you can also link the folder into a project:
-
-```bash
-mkdir -p .opencode/plugins
-ln -s /Users/you/src/opencode-forge-lessons .opencode/plugins/opencode-forge-lessons
-```
+Or symlink it into `.opencode/plugins/opencode-forge-lessons`.
 
 ## State
 
